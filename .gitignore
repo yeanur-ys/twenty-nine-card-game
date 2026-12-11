@@ -1,0 +1,25 @@
+# Build output and caches
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific settings (SDK path)
+local.properties
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+
+# Built apps: publish them as GitHub Release downloads, not in the repo
+*.apk
+*.aab
+
+# Signing keys and secrets
+keystore.properties
+*.jks
+*.keystore
+.env
